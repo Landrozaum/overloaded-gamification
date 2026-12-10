@@ -13,13 +13,6 @@ body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#1
 .scr.on{display:flex}
 h1,h2,h3{font-family:var(--disp);font-weight:400;margin:0;letter-spacing:.02em}
 .logo{font-size:clamp(46px,11vw,100px);line-height:1;color:#fff;text-shadow:4px 4px 0 var(--mg),-3px -3px 0 var(--cy),0 0 44px #2ee6d655}
- .logo-img {
-    width: min(90vw, 620px);
-    height: auto;
-    display: block;
-    object-fit: contain;
-    filter: drop-shadow(0 0 18px #2ee6d655);
-}
 .sub{color:var(--mu);font-size:clamp(14px,2.4vw,18px);margin:0}
 .btn{font:400 clamp(15px,2.8vw,20px) var(--disp);border:0;border-radius:12px;padding:14px 26px;background:var(--yl);color:#1a1300;box-shadow:0 5px 0 #a07d00;cursor:pointer;min-width:min(300px,86vw)}
 .btn:active{transform:translateY(3px);box-shadow:0 2px 0 #a07d00}
@@ -355,8 +348,7 @@ kbd{font:600 12px var(--body);background:#1d3060;border:1px solid var(--ln);bord
     <div class="cpr"><div class="cpn"><b id="cpP">0</b><small>%</small></div><div class="cpb" role="progressbar" aria-label="Carga do processador" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="cpBar"></i></div></div>
     <div class="cpw" id="cpW" aria-hidden="true">⚠ SOBRECARGA CRÍTICA</div>
    </div>
-   <!--<h1 class="logo">OVERLOADED</h1>-->
-   <img class="logo-img" src="logo-overloaded.png" alt="OVERLOADED">
+   <h1 class="logo">OVERLOADED</h1>
    <p class="sub">Think fast. Keep it running.</p>
    <div class="modes">
     <div class="mw c1"><button class="mode c1" data-go="map"><small>MODO PRINCIPAL</small><b>▶ CAMPANHA</b></button><button class="mi" type="button" aria-label="Sobre o modo Campanha" aria-expanded="false" aria-controls="ip1">i</button><div class="mpop" id="ip1" role="tooltip">Aulas com o professor-robô Byte e fases em quatro setores, do Junior ao Especial.</div></div>
