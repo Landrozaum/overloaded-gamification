@@ -1,6 +1,6 @@
 ## 🎮 Jogar OVERLOADED
 
-[▶️ Acessar o jogo](https://SEU-USUARIO.github.io/overloaded/)
+[▶️ Acessar o jogo](https://landrozaum.github.io/overloaded-gamification/)
 
 # 🖥️ OVERLOADED
 
