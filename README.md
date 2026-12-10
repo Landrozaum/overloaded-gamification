@@ -1,3 +1,7 @@
+## 🎮 Jogar OVERLOADED
+
+[▶️ Acessar o jogo](https://SEU-USUARIO.github.io/overloaded/)
+
 # 🖥️ OVERLOADED
 
 ### Um jogo para ensinar a indecidibilidade do Problema da Parada
@@ -26,3 +30,4 @@ O projeto busca apresentar conceitos relacionados à teoria da computação, esp
 - **Algoritmos:** entender como instruções e estruturas de repetição influenciam a execução de um programa.
 - **Computabilidade:** explorar os limites do que pode ser resolvido computacionalmente.
 - **Indecidibilidade:** compreender que existem problemas para os quais não há um algoritmo geral capaz de fornecer uma resposta correta para todas as entradas.
+
